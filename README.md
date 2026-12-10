@@ -1,8 +1,7 @@
 TF2 ITEM METADATA FIXES VOL. 2
 
-============================================================
 1. ITEM TYPE RECLASSIFICATIONS 
-============================================================
+
 
 Master's Yellow Belt: Hat -> Headband
 Horseless Headless Horseman's Head: Hat -> Holiday Hat
