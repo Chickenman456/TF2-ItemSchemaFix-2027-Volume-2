@@ -2,7 +2,7 @@
 
 ## 1. Item Type Reclassifications
 
-The following items have had their item types reclassified to better reflect their actual appearance or function.
+The following items have had their item types reclassified.
 
 | Item | Previous Type | New Type |
 |---|---|---|
@@ -44,8 +44,6 @@ The following items have had their item types reclassified to better reflect the
 | Demonic Dome | Hat | Helmet |
 | Mannhattan Protect | Hat | Safety Apparatus |
 
-**37 item type reclassifications.**
-
 ## 2. Item Type Localization Key Corrections
 
 Added the missing `#` prefix to the item-type localization key for each of the following items.
@@ -66,7 +64,6 @@ To the best of my knowledge, these are the only items affected by this problem:
 - The Lonesome Loafers
 - The Danger
 
-**11 item-type localization keys corrected.**
 
 ## 3. Backpack Pickup / Drop Sound Overrides
 
@@ -86,7 +83,6 @@ Overrode the existing pickup and drop sounds for the following items:
 | Pickup | `ui/item_default_pickup.wav` | `ui/item_gooey_pickup.wav` |
 | Drop | `ui/item_default_drop.wav` | `ui/item_gooey_pickup.wav` |
 
-**2 items with backpack sound overrides.**
 
 ## Summary
 
@@ -96,4 +92,3 @@ Overrode the existing pickup and drop sounds for the following items:
 
 **49 unique item definitions updated in total.**
 
-*Cadaver's Cranium received both an item type reclassification and sound overrides, so the category counts overlap.*
