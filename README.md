@@ -4,7 +4,7 @@
 
 The following items have had their item types reclassified.
 
-| Item | Previous Type | New Type |
+| Item | Current | New |
 |---|---|---|
 | Master's Yellow Belt | Hat | Headband |
 | Horseless Headless Horseman's Head | Hat | Holiday Hat |
@@ -71,14 +71,14 @@ Overrode the existing pickup and drop sounds for the following items:
 
 ### Cadaver's Cranium
 
-| Sound | Previous | New |
+| Sound | Current | New |
 |---|---|---|
 | Pickup | `ui/item_hat_pickup.wav` | `ui/item_gooey_pickup.wav` |
 | Drop | `ui/item_hat_drop.wav` | `ui/item_gooey_pickup.wav` |
 
 ### The Make Ogre
 
-| Sound | Previous | New |
+| Sound | Current | New |
 |---|---|---|
 | Pickup | `ui/item_default_pickup.wav` | `ui/item_gooey_pickup.wav` |
 | Drop | `ui/item_default_drop.wav` | `ui/item_gooey_pickup.wav` |
