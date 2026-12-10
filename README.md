@@ -1,0 +1,90 @@
+TF2 ITEM METADATA FIXES VOL. 2
+
+============================================================
+1. ITEM TYPE RECLASSIFICATIONS 
+============================================================
+
+Master's Yellow Belt: Hat -> Headband
+Horseless Headless Horseman's Head: Hat -> Holiday Hat
+Cadaver's Cranium: Hat -> Hair
+Hero's Hachimaki: Bandana -> Headband
+Humanitarian's Hachimaki: Bandana -> Headband
+MONOCULUS!: Hat -> Holiday Hat
+The Skull Island Topper: Hat -> Holiday Hat
+Soldered Sensei: Hat -> Headband
+The Filamental: Mask -> Lantern
+Respectless Robo-Glove: Hat -> Glove
+The Hidden Dragon: Costume -> Headband
+The Trepanabotomizer: Hat -> Headache
+Pin Pals: Costume -> Mascot
+Bozo's Bouffant: Costume -> Hair
+The Corpsemopolitan: Costume -> Refreshment
+Teutonkahmun: Costume -> Crown
+The Larval Lid: Hat -> Infestation
+Antarctic Parka: Coat -> Parka
+Forgotten King's Pauldrons: Costume -> Armor
+Bone-Cut Belt: Costume -> Armor
+Crusader's Getup: Apparel -> Uniform
+Aloha Apparel: Apparel -> Shirt
+Paka Parka: Coat -> Parka
+Death Stare: Mask -> Bones
+Under Cover: Costume -> Bandages
+Das Naggenvatcher: Hat -> Helmet
+Sole Mate: Hat -> Fish
+Herzensbrecher: Cosmetic Item -> Life Support
+Beep Man: Cosmetic Item -> Electronic Device
+Tiny Texan: Hat -> Robotic Head
+Wandering Wraith: Hat -> Ghost
+The Hook, Line, and Thinker: Hat -> Headache
+Reindoonihorns: Hat -> Headphones
+Mooshanka: Hat -> Antlers
+Horror Shawl: Hat -> Hood
+Demonic Dome: Hat -> Helmet
+Mannhattan Protect: Hat -> Safety Apparatus
+
+============================================================
+2. ITEM TYPE LOCALIZATION KEY CORRECTIONS 
+============================================================
+
+Added the missing # prefix to the item-type localization key for each of these item. 
+
+This created a "duplicate" item type, and would send the following items to the last page of your backpack when sorting by item type. 
+
+The following items, to the best of my knowledge, are the only items affected by this problem.
+
+The Teufort Tooth Kicker
+The Texas Half-Pants
+The Lacking Moral Fiber Mask
+The Menpo
+The K-9 Mane
+The Foppish Physician
+The Distinguished Rogue
+Der Wintermantel
+Doc's Holiday
+The Lonesome Loafers
+The Danger
+
+============================================================
+3. BACKPACK PICKUP / DROP SOUND OVERRIDES
+============================================================
+
+
+Cadaver's Cranium
+- Pickup: ui/item_hat_pickup.wav -> ui/item_gooey_pickup.wav
+- Drop: ui/item_hat_drop.wav -> ui/item_gooey_pickup.wav
+
+The Make Ogre
+- Pickup: ui/item_default_pickup.wav -> ui/item_gooey_pickup.wav
+- Drop: ui/item_default_drop.wav -> ui/item_gooey_pickup.wav
+
+
+============================================================
+SUMMARY
+============================================================
+
+37 item type reclassifications.
+11 item-type localization keys corrected with the missing # prefix.
+2 items with backpack sound overrides.
+
+49 unique item definitions updated in total.
+
