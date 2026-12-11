@@ -64,10 +64,7 @@ To the best of my knowledge, these are the only items affected by this problem:
 - The Lonesome Loafers
 - The Danger
 
-
 ## 3. Backpack Pickup / Drop Sound Overrides
-
-Overrode the existing pickup and drop sounds for the following items:
 
 ### Cadaver's Cranium
 
@@ -83,7 +80,6 @@ Overrode the existing pickup and drop sounds for the following items:
 | Pickup | `ui/item_default_pickup.wav` | `ui/item_gooey_pickup.wav` |
 | Drop | `ui/item_default_drop.wav` | `ui/item_gooey_pickup.wav` |
 
-
 ## Summary
 
 - **37** item type reclassifications
@@ -91,4 +87,3 @@ Overrode the existing pickup and drop sounds for the following items:
 - **2** items with backpack sound overrides
 
 **49 unique item definitions updated in total.**
-
