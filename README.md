@@ -74,7 +74,6 @@ The table below shows the sound assignment before the change and the intended ne
 
 | Item / Definition | Sound | Previous assignment | Changed to |
 |---|---|---|---|
-| Upgradeable TF_WEAPON_KNIFE | Drop | `ui/item_metal_weapon_drop.wav` | `ui/item_boxing_gloves_drop.wav` |
 | Upgradeable TF_WEAPON_FISTS | Pickup | No item-specific override | `ui/item_boxing_gloves_pickup.wav` |
 | The Neon Annihilator | Pickup | No item-specific override | `ui/item_metal_weapon_pickup.wav` |
 | The Neon Annihilator | Drop | No item-specific override | `ui/item_metal_weapon_drop.wav` |
