@@ -1,10 +1,14 @@
 # TF2 Item Metadata Fixes Vol. 2
 
-A collection of Team Fortress 2 item metadata corrections. This project changes `items_game.txt` metadata only; it does not add or modify models, textures, or other game assets.
+A collection of Team Fortress 2 item metadata corrections for `items_game.txt`.
 
-## Item Type Reclassifications
+This project changes item definitions and metadata only. It does not add or modify models, textures, sounds, or other game assets. Sound-related entries below assign existing TF2 sound files to item definitions; they do not include new audio files.
 
-The following items have had their item types reclassified.
+The edited file is based on the December 10, 2026 in-game `items_game.txt` supplied for this project.
+
+## 1. Item Type Reclassifications
+
+The following item-specific item types were changed:
 
 | Item | Previous type | New type |
 |---|---|---|
@@ -46,11 +50,20 @@ The following items have had their item types reclassified.
 | Demonic Dome | Hat | Helmet |
 | Mannhattan Protect | Hat | Safety Apparatus |
 
-**37 item type reclassifications.**
+The first 24 entries change an item's classification. The remaining 13 add a more specific item-level type in place of the broader type inherited from the item's prefab.
 
-## Item Type Localization Key Corrections
+## 2. Additional Item Type Corrections
 
-Added the missing `#` prefix to the item-type localization key for the following items:
+These two item-specific types were also corrected:
+
+| Item | Previous type | New type |
+|---|---|---|
+| The Nabler (Robotic Boogaloo set) | Mask | Robotic Head |
+| Esprit De Corps | Jacket | Suit |
+
+## 3. Item Type Localization Key Corrections
+
+Added the missing `#` prefix to the item-type localization key for:
 
 - The Teufort Tooth Kicker
 - The Texas Half-Pants
@@ -63,50 +76,43 @@ Added the missing `#` prefix to the item-type localization key for the following
 - Doc's Holiday
 - The Lonesome Loafers
 - The Danger
+- The King of Scotland Cape
 
-These corrections address duplicate item-type entries that caused the affected items to sort incorrectly in the backpack.
+## 4. Backpack Pickup / Drop Sound Assignments
 
-**11 item-type localization keys corrected.**
+These changes assign existing sound files to item definitions. Where an item has separate pickup and drop values, both are listed.
 
-## Backpack Pickup / Drop Sound Changes
+| Item / definition | Pickup sound | Drop sound |
+|---|---|---|
+| Heavy's Fists (regular stock item definition, Defindex 5) | `ui/item_boxing_gloves_pickup.wav` | Unchanged |
+| The Neon Annihilator | `ui/item_metal_weapon_pickup.wav` | `ui/item_metal_weapon_drop.wav` |
+| The Neon Annihilator (promotional duplicate definition) | `ui/item_metal_weapon_pickup.wav` | `ui/item_metal_weapon_drop.wav` |
+| Random Droppable Paints Package | `ui/item_paint_can_pickup.wav` | `ui/item_cardboard_drop.wav` (unchanged) |
+| Halloween Unfilled Spellbook | `ui/item_hat_pickup.wav` | `ui/item_hat_drop.wav` |
+| Spellbook (base item definition) | `ui/item_paper_pickup.wav` | `ui/item_paper_pickup.wav` |
+| Spellbook weapon definition (`TF_WEAPON_SPELLBOOK`) | `ui/item_paper_pickup.wav` | `ui/item_paper_pickup.wav` |
+| Duck Badge | `ui/item_mtp_pickup.wav` | `ui/item_mtp_drop.wav` |
+| The Crossing Guard | `ui/item_metal_weapon_pickup.wav` | `ui/item_metal_weapon_drop.wav` |
+| The Hot Hand | `ui/item_rubber_pickup.wav` | `ui/item_hat_drop.wav` |
+| Halloween Contract Package | `ui/item_pack_pickup.wav` | `ui/item_pack_drop.wav` |
+| Secret Diary | `ui/item_metal_tiny_pickup.wav` | `ui/item_metal_tiny_drop.wav` |
+| Gnome Dome | `ui/item_cardboard_pickup.wav` | `ui/item_cardboard_drop.wav` |
+| Cadaver's Cranium | `ui/item_gooey_pickup.wav` | `ui/item_gooey_pickup.wav` |
+| The Make Ogre | `ui/item_gooey_pickup.wav` | `ui/item_gooey_pickup.wav` |
 
-The table below shows the sound assignment before the change and the intended new assignment. “No item-specific override” means the definition previously inherited its sound behavior rather than declaring its own sound.
+### Definition notes
 
-| Item / Definition | Sound | Previous assignment | Changed to |
-|---|---|---|---|
-| Upgradeable TF_WEAPON_FISTS | Pickup | No item-specific override | `ui/item_boxing_gloves_pickup.wav` |
-| The Neon Annihilator | Pickup | No item-specific override | `ui/item_metal_weapon_pickup.wav` |
-| The Neon Annihilator | Drop | No item-specific override | `ui/item_metal_weapon_drop.wav` |
-| Promo Neon Annihilator | Pickup | No item-specific override | `ui/item_metal_weapon_pickup.wav` |
-| Promo Neon Annihilator | Drop | No item-specific override | `ui/item_metal_weapon_drop.wav` |
-| Random Droppable Paints Package | Pickup | `ui/item_cardboard_pickup.wav` | `ui/item_paint_can_pickup.wav` |
-| Halloween Unfilled Spellbook | Pickup | `ui/item_metal_scrap_pickup.wav` | `ui/item_hat_pickup.wav` |
-| Halloween Unfilled Spellbook | Drop | `ui/item_metal_scrap_drop.wav` | `ui/item_hat_drop.wav` |
-| Basic Spellbook | Pickup | No item-specific override | `ui/item_paper_pickup.wav` |
-| Basic Spellbook | Drop | No item-specific override | `ui/item_paper_pickup.wav` |
-| TF_WEAPON_SPELLBOOK | Pickup | No item-specific override | `ui/item_paper_pickup.wav` |
-| TF_WEAPON_SPELLBOOK | Drop | No item-specific override | `ui/item_paper_pickup.wav` |
-| Duck Badge | Pickup | `ui/item_paper_pickup.wav` | `ui/item_mtp_pickup.wav` |
-| Duck Badge | Drop | `ui/item_paper_pickup.wav` | `ui/item_mtp_drop.wav` |
-| The Crossing Guard | Pickup | `ui/item_wood_pole_pickup.wav` | `ui/item_metal_weapon_pickup.wav` |
-| The Hot Hand | Pickup | No item-specific override | `ui/item_rubber_pickup.wav` |
-| The Hot Hand | Drop | No item-specific override | `ui/item_hat_drop.wav` |
-| Halloween Contract Package | Pickup | `ui/item_paper_pickup.wav` | `ui/item_pack_pickup.wav` |
-| Halloween Contract Package | Drop | `ui/item_paper_pickup.wav` | `ui/item_pack_drop.wav` |
-| Secret Diary | Pickup | `ui/item_paper_pickup.wav` | `ui/item_metal_tiny_pickup.wav` |
-| Secret Diary | Drop | `ui/item_paper_pickup.wav` | `ui/item_metal_tiny_drop.wav` |
-| Gnome Dome | Pickup | No item-specific override | `ui/item_cardboard_pickup.wav` |
-| Gnome Dome | Drop | No item-specific override | `ui/item_cardboard_drop.wav` |
-| Cadaver's Cranium | Pickup | `ui/item_hat_pickup.wav` | `ui/item_gooey_pickup.wav` |
-| Cadaver's Cranium | Drop | `ui/item_hat_drop.wav` | `ui/item_gooey_pickup.wav` |
-| The Make Ogre | Pickup | No item-specific override | `ui/item_gooey_pickup.wav` |
-| The Make Ogre | Drop | No item-specific override | `ui/item_gooey_pickup.wav` |
-
+- **Heavy's Fists:** The pickup override belongs on the regular stock Fists definition (Defindex 5), not the separate upgradeable Fists definition (Defindex 195). The upgradeable definition is left unchanged, so it does not receive this custom pickup sound.
+- **The Neon Annihilator promotional definition:** `Promo Neon Annihilator` is a duplicate item definition for The Neon Annihilator, not a separate weapon.
+- **The Nabler:** Its existing robot-arm pickup and drop sounds are preserved; only its item type is changed to Robotic Head.
+- **Spellbook definitions:** `Basic Spellbook` is the base item definition; `TF_WEAPON_SPELLBOOK` is the Spellbook weapon definition.
+- **Halloween Transmogrifier:** No changes are made to it. Its existing inherited sound behavior is left alone.
+- **Knife:** No pickup or drop sound change is included. Its original sound assignments are preserved.
 
 ## Summary
 
-- **37** item type reclassifications
-- **11** item-type localization key corrections
-- **16** item / definition entries with pickup or drop sound changes
-
-**49 unique item definitions** are covered by the item-type and localization changes; the sound section includes overlapping definitions as applicable.
+- 37 item-type reclassifications and more-specific item-level overrides (24 reclassifications and 13 more-specific overrides).
+- 2 additional item-type corrections (The Nabler and Esprit De Corps).
+- 12 item-type localization key prefix corrections.
+- 15 item definitions with intended pickup and/or drop sound assignments changed.
+- No new or modified models, textures, audio files, or other game assets.
