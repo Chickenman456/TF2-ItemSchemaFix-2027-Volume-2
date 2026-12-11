@@ -1,10 +1,6 @@
 # TF2 Item Metadata Fixes Vol. 2
 
-A collection of Team Fortress 2 item metadata corrections for `items_game.txt`.
-
-This project changes item definitions and metadata only. It does not add or modify models, textures, sounds, or other game assets. Sound-related entries below assign existing TF2 sound files to item definitions; they do not include new audio files.
-
-The edited file is based on the December 10, 2026 in-game `items_game.txt` supplied for this project.
+The edited file is based on the Smissmas 2026 in-game `items_game.txt`.
 
 ## 1. Item Type Reclassifications
 
@@ -49,19 +45,10 @@ The following item-specific item types were changed:
 | Horror Shawl | Hat | Hood |
 | Demonic Dome | Hat | Helmet |
 | Mannhattan Protect | Hat | Safety Apparatus |
-
-The first 24 entries change an item's classification. The remaining 13 add a more specific item-level type in place of the broader type inherited from the item's prefab.
-
-## 2. Additional Item Type Corrections
-
-These two item-specific types were also corrected:
-
-| Item | Previous type | New type |
-|---|---|---|
-| The Nabler (Robotic Boogaloo set) | Mask | Robotic Head |
+| The Nabler | Mask | Robotic Head |
 | Esprit De Corps | Jacket | Suit |
 
-## 3. Item Type Localization Key Corrections
+## 2. Item Type Formatting Fixes
 
 Added the missing `#` prefix to the item-type localization key for:
 
@@ -78,21 +65,15 @@ Added the missing `#` prefix to the item-type localization key for:
 - The Danger
 - The King of Scotland Cape
 
-## 4. Backpack Pickup / Drop Sound Assignments
-
-These changes assign existing sound files to item definitions. Where an item has separate pickup and drop values, both are listed.
+## 3. Backpack UI Sounds
 
 | Item / definition | Pickup sound | Drop sound |
 |---|---|---|
-| Heavy's Fists (regular stock item definition, Defindex 5) | `ui/item_boxing_gloves_pickup.wav` | Unchanged |
+| Heavy's Fists | `ui/item_boxing_gloves_pickup.wav` | Unchanged |
 | The Neon Annihilator | `ui/item_metal_weapon_pickup.wav` | `ui/item_metal_weapon_drop.wav` |
-| The Neon Annihilator (promotional duplicate definition) | `ui/item_metal_weapon_pickup.wav` | `ui/item_metal_weapon_drop.wav` |
-| Random Droppable Paints Package | `ui/item_paint_can_pickup.wav` | `ui/item_cardboard_drop.wav` (unchanged) |
 | Halloween Unfilled Spellbook | `ui/item_hat_pickup.wav` | `ui/item_hat_drop.wav` |
-| Spellbook (base item definition) | `ui/item_paper_pickup.wav` | `ui/item_paper_pickup.wav` |
-| Spellbook weapon definition (`TF_WEAPON_SPELLBOOK`) | `ui/item_paper_pickup.wav` | `ui/item_paper_pickup.wav` |
+| Spellbook | `ui/item_paper_pickup.wav` | `ui/item_paper_pickup.wav` |
 | Duck Badge | `ui/item_mtp_pickup.wav` | `ui/item_mtp_drop.wav` |
-| The Crossing Guard | `ui/item_metal_weapon_pickup.wav` | `ui/item_metal_weapon_drop.wav` |
 | The Hot Hand | `ui/item_rubber_pickup.wav` | `ui/item_hat_drop.wav` |
 | Halloween Contract Package | `ui/item_pack_pickup.wav` | `ui/item_pack_drop.wav` |
 | Secret Diary | `ui/item_metal_tiny_pickup.wav` | `ui/item_metal_tiny_drop.wav` |
@@ -100,19 +81,8 @@ These changes assign existing sound files to item definitions. Where an item has
 | Cadaver's Cranium | `ui/item_gooey_pickup.wav` | `ui/item_gooey_pickup.wav` |
 | The Make Ogre | `ui/item_gooey_pickup.wav` | `ui/item_gooey_pickup.wav` |
 
-### Definition notes
+## 4. Bodygroup Support
 
-- **Heavy's Fists:** The pickup override belongs on the regular stock Fists definition (Defindex 5), not the separate upgradeable Fists definition (Defindex 195). The upgradeable definition is left unchanged, so it does not receive this custom pickup sound.
-- **The Neon Annihilator promotional definition:** `Promo Neon Annihilator` is a duplicate item definition for The Neon Annihilator, not a separate weapon.
-- **The Nabler:** Its existing robot-arm pickup and drop sounds are preserved; only its item type is changed to Robotic Head.
-- **Spellbook definitions:** `Basic Spellbook` is the base item definition; `TF_WEAPON_SPELLBOOK` is the Spellbook weapon definition.
-- **Halloween Transmogrifier:** No changes are made to it. Its existing inherited sound behavior is left alone.
-- **Knife:** No pickup or drop sound change is included. Its original sound assignments are preserved.
-
-## Summary
-
-- 37 item-type reclassifications and more-specific item-level overrides (24 reclassifications and 13 more-specific overrides).
-- 2 additional item-type corrections (The Nabler and Esprit De Corps).
-- 12 item-type localization key prefix corrections.
-- 15 item definitions with intended pickup and/or drop sound assignments changed.
-- No new or modified models, textures, audio files, or other game assets.
+|---|---|
+| Hot Hand | righthand |
+| Abhorrent Appendages | righthand |
