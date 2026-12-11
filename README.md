@@ -83,6 +83,7 @@ Added the missing `#` prefix to the item-type localization key for:
 
 ## 4. Bodygroup Support
 
+| Item | Bodygroup |
 |---|---|
 | Hot Hand | righthand |
 | Abhorrent Appendages | righthand |
