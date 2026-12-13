@@ -47,6 +47,12 @@ The following item-specific item types were changed:
 | Mannhattan Protect | Hat | Safety Apparatus |
 | The Nabler | Mask | Robotic Head |
 | Esprit De Corps | Jacket | Suit |
+| Mining Light | Helmet | Lantern |
+| Data Mining Light | Helmet | Lantern |
+| Mr. Mundee's Wild Ride | Cosmetic Item | Mascot |
+| Guilden Guardian | Shirt | Tunic |
+| Corona Australis | Cosmetic Augmentation | Robotic Head |
+| One-Man Convoy | Costume Piece | Robotic Head |
 
 ## 2. Item Type Formatting Fixes
 
