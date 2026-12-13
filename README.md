@@ -44,7 +44,7 @@ The following item-specific item types were changed:
 | Mooshanka | Hat | Antlers |
 | Horror Shawl | Hat | Hood |
 | Demonic Dome | Hat | Helmet |
-| Mannhattan Protect | Hat | Safety Apparatus |
+| Mannhattan Protect (Engineer) | Hat | Safety Apparatus |
 | The Nabler | Mask | Robotic Head |
 | Esprit De Corps | Jacket | Suit |
 | Mining Light | Helmet | Lantern |
