@@ -54,6 +54,9 @@ The following item-specific item types were changed:
 | Corona Australis | Cosmetic Augmentation | Robotic Head |
 | One-Man Convoy | Costume Piece | Robotic Head |
 | Hanger-On Hood | Hat | Hood |
+| Surgical Shroud | Coat | Shroud |
+| Zepheniah's Shroud | Mask | Shroud |
+
 
 ## 2. Item Type Formatting Fixes
 
