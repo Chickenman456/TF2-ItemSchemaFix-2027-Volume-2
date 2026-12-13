@@ -53,6 +53,7 @@ The following item-specific item types were changed:
 | Guilden Guardian | Shirt | Tunic |
 | Corona Australis | Cosmetic Augmentation | Robotic Head |
 | One-Man Convoy | Costume Piece | Robotic Head |
+| Hanger-On Hood | Hat | Hood |
 
 ## 2. Item Type Formatting Fixes
 
