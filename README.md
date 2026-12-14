@@ -1,6 +1,6 @@
 # TF2 Item Metadata Fixes Vol. 2
 
-The edited file is based on the Smissmas 2026 in-game `items_game.txt`.
+The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items_game.txt`.
 
 ## 1. Item Type Reclassifications
 
