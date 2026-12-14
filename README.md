@@ -56,6 +56,9 @@ The following item-specific item types were changed:
 | Hanger-On Hood | Hat | Hood |
 | Surgical Shroud | Coat | Shroud |
 | Zepheniah's Shroud | Mask | Shroud |
+| Apparition's Aspect | Mask | Ghost |
+| Pyr'O Lantern | Mask | Lantern |
+| Pyro in Chinatown | Flair! | Lantern |
 
 
 ## 2. Item Type Formatting Fixes
