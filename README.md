@@ -61,11 +61,11 @@ The following item-specific item types were changed:
 | Pyro in Chinatown | Flair! | Lantern |
 | Minsk Beef | Costume Piece | Horns |
 | Ripped Runts | Pants | Torn Pants |
-| B-Ankh! | Wrap | Bandages | *
-| Bunnyhopper's Ballistics Vest | Cosmetic Armor | Vest | *
+| B-Ankh! | Wrap | Bandages | ❗
+| Bunnyhopper's Ballistics Vest | Cosmetic Armor | Vest | ❗
 
-* "wrap" translated poorly outside of English, so this was changed to Bandages.
-* Bunnyhopper's Ballistics Vest's type was reverted from last update.
+❗ "wrap" translated poorly outside of English, so this was changed to Bandages.
+❗ Bunnyhopper's Ballistics Vest's type was reverted from last update.
 
 
 ## 2. Item Type Formatting Fixes
