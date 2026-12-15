@@ -59,6 +59,8 @@ The following item-specific item types were changed:
 | Apparition's Aspect | Mask | Ghost |
 | Pyr'O Lantern | Mask | Lantern |
 | Pyro in Chinatown | Flair! | Lantern |
+| Minsk Beef | Costume Piece | Horns |
+| Ripped Runts | Pants | Torn Pants |
 
 
 ## 2. Item Type Formatting Fixes
