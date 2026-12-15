@@ -64,8 +64,10 @@ The following item-specific item types were changed:
 | B-Ankh! | Wrap | Bandages | ❗
 | Bunnyhopper's Ballistics Vest | Cosmetic Armor | Vest | ❗
 
-❗ "wrap" translated poorly outside of English, so this was changed to Bandages.
-❗ Bunnyhopper's Ballistics Vest's type was reverted from last update.
+
+❗ B-Ankh! - "wrap" translated poorly outside of English, so this was changed to Bandages.
+
+❗ Bunnyhopper's Ballistics Vest - Item type was reverted from last update for consistency.
 
 
 ## 2. Item Type Formatting Fixes
