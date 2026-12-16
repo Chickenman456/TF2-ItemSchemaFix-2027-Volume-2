@@ -1,8 +1,8 @@
 # TF2 Item Metadata Fixes Vol. 2
 
-The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items_game.txt`.
+The edited file is based on the December 15th 2026 in-game `items_game.txt`.
 
-## 1. Item Type Reclassifications
+## 1. Item Type Re classifications
 
 
 **Implemented as per Dec 15 Patch**
@@ -82,7 +82,7 @@ The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items
 
 
 
-## 1.B. Reverts or edits of previously implemented tags.
+## 1.B. Revert of previously implemented tags.
 
 | Item | Previous type | New type |
 |---|---|---|
@@ -111,15 +111,21 @@ B-Ankh!'s "wrap" item type translated poorly outside of English, so this was cha
 - Magical Mount
 - Mr. Mundee's Wild Ride
 
-### Mammal Head
+### Primate Head
 - Grease Monkey
 - Poopy Doe
 - Kathman Hairdo
+
+### Kangaroo Head
 - Marsupial Muzzle
+
+### Goat Head
 - Blastphomet
 
-### Reptile Head
+### Turtle Head
 - Dell in the Shell
+  
+### Crocodile Head
 - Crocodile Mundee
 
 ### Fish Head
@@ -131,8 +137,7 @@ B-Ankh!'s "wrap" item type translated poorly outside of English, so this was cha
 ### Alien Head
 - Alien Cranium
 
-### Bug Head
-- Six-Eyed Specs
+### Insect Head
 - Buzz Killer
 
 Or, much more simply, just "Animal Head" will do.
