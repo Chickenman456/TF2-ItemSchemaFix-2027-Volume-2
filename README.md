@@ -65,17 +65,20 @@ The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items
 |---|---|---|
 | Minsk Beef | Costume Piece | Horns |
 | Ripped Runts | Pants | Torn Pants |
-| Abominable Snow Pants | Costume Piece | Pants |
 | Terrier Trousers | Costume Piece | Pants |
 | Wrap Batter | Costume Piece | Hat |
-| HellHunter's Headpiece | Costume Piece | Hat |
-| Spooky Head Bounders | Hat | Headband |
+| Holy Hunter | Costume Piece | Hat |
+| Hell Hunter's Headpiece | Costume Piece | Hat |
+| Spooky Head Bouncers | Hat | Headband |
 | Cozy Catchers | Hat | Headband |
 | Holy Hunter | Costume Piece | Hat |
 | The Nabler | Mask | Robotic Head |
 | Mined Mine | Hat | Headache |
 | Esprit De Corps | Jacket | Suit|
 | Honcho's Headgear | Hat | Headgear |
+| Hound's Hood | Costume Piece | Hood |
+| Dead Heat | Mask | Robotic Head |
+| Halogen Head Lamp | Hat | Lantern |
 
 
 
@@ -83,14 +86,10 @@ The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items
 
 | Item | Previous type | New type |
 |---|---|---|
-| Aloha Apparel | Shirt | Apparel |
 | B-Ankh! | Wrap | Bandages |
-| Bunnyhopper's Ballistics Vest | Cosmetic Armor | Vest |
-
 
 **Reasoning:** 
 B-Ankh!'s "wrap" item type translated poorly outside of English, so this was changed to Bandages.
-Bunnyhopper's Ballistics Vest and Aloha Apparel were reverted to be consistent with their item name.
 
 ## 1.B. Suggestions for New Types
 
@@ -98,9 +97,9 @@ Bunnyhopper's Ballistics Vest and Aloha Apparel were reverted to be consistent w
 - Hotrod
 - Heat Shield
 
-**Reasoning:** "Shield" translates poorly in this context in other languages.
+**Reasoning:** Since it shares the same item type as several shield weapons, "Shield" translates poorly in this context to other languages. These items either need to be changed to mask or given a new type entirely.
 
-### Mounts
+### Mounts (or Cosmetic Vehicle)
 - Carry-Van
 - Grounded Flyboy
 - Hovering Hotshot
@@ -109,24 +108,34 @@ Bunnyhopper's Ballistics Vest and Aloha Apparel were reverted to be consistent w
 - War Blunder
 - Rolfe Copter
 - Pony Express
+- Magical Mount
+- Mr. Mundee's Wild Ride
 
 ### Mammal Head
 - Grease Monkey
 - Poopy Doe
 - Kathman Hairdo
 - Marsupial Muzzle
+- Blastphomet
 
 ### Reptile Head
-- Remorseless Raptor
 - Dell in the Shell
 - Crocodile Mundee
 
 ### Fish Head
+- Pyro Shark
+- Cap'n Calamari
+- Fiercesome Fluorescence
+- Dadliest Catch
+
+### Alien Head
+- Alien Cranium
 
 ### Bug Head
 - Six-Eyed Specs
 - Buzz Killer
 
+Or, much more simply, just "Animal Head" will do.
 
 ## 2. Item Type Formatting Fixes
 
