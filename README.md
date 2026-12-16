@@ -69,15 +69,15 @@ The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items
 | Wrap Batter | Costume Piece | Hat |
 | Holy Hunter | Costume Piece | Hat |
 | Hell Hunter's Headpiece | Costume Piece | Hat |
+| Holy Hunter | Costume Piece | Hat |
 | Spooky Head Bouncers | Hat | Headband |
 | Cozy Catchers | Hat | Headband |
-| Holy Hunter | Costume Piece | Hat |
 | The Nabler | Mask | Robotic Head |
+| Dead Heat | Mask | Robotic Head |
 | Mined Mine | Hat | Headache |
-| Esprit De Corps | Jacket | Suit|
+| Esprit De Corps | Jacket | Suit |
 | Honcho's Headgear | Hat | Headgear |
 | Hound's Hood | Costume Piece | Hood |
-| Dead Heat | Mask | Robotic Head |
 | Halogen Head Lamp | Hat | Lantern |
 
 
@@ -91,7 +91,7 @@ The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items
 **Reasoning:** 
 B-Ankh!'s "wrap" item type translated poorly outside of English, so this was changed to Bandages.
 
-## 1.B. Suggestions for New Types
+## 1.C. Suggestions for New Types
 
 ### Welding Mask
 - Hotrod
@@ -139,6 +139,8 @@ Or, much more simply, just "Animal Head" will do.
 
 ## 2. Item Type Formatting Fixes
 
+**Implemented as per Dec 15 Patch**
+
 Added the missing `#` prefix to the item-type localization key for:
 
 - ~~The Teufort Tooth Kicker~~
@@ -154,7 +156,6 @@ Added the missing `#` prefix to the item-type localization key for:
 - ~~The Danger~~
 - ~~The King of Scotland Cape~~
 
-**Implemented!**
 
 ## 3. Backpack UI Sounds
 
