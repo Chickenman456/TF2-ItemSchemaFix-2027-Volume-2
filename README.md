@@ -57,6 +57,11 @@ The following item-specific item types were changed:
 | ~~Apparition's Aspect~~ | ~~Mask~~ | ~~Ghost~~ |
 | ~~Pyr'O Lantern~~ | ~~Mask~~ | ~~Lantern~~ |
 | ~~Pyro in Chinatown~~ | ~~Flair!~~ | ~~Lantern~~ |
+
+**Implemented!**
+
+| Item | Previous type | New type |
+|---|---|---|
 | Minsk Beef | Costume Piece | Horns |
 | Ripped Runts | Pants | Torn Pants |
 | Abominable Snow Pants | Costume Piece | Pants |
@@ -70,6 +75,7 @@ The following item-specific item types were changed:
 | Mined Mine | Hat | Headache |
 | Esprit De Corps | Jacket | Suit|
 
+
 ## 1.B. Reverts or edits of previously implemented tags.
 
 | Item | Previous type | New type |
@@ -78,8 +84,10 @@ The following item-specific item types were changed:
 | B-Ankh! | Wrap | Bandages |
 | Bunnyhopper's Ballistics Vest | Cosmetic Armor | Vest |
 
-❗ B-Ankh! - "wrap" translated poorly outside of English, so this was changed to Bandages.
-❗ Bunnyhopper's Ballistics Vest - Item type was reverted from last update for consistency.
+
+**Reasoning:** 
+B-Ankh!'s "wrap" item type translated poorly outside of English, so this was changed to Bandages.
+Bunnyhopper's Ballistics Vest and Aloha Apparel were reverted to be consistent with their item name.
 
 ## 1.B. Suggestions for New Types
 
