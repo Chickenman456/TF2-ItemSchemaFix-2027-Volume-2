@@ -4,7 +4,8 @@ The edited file is based on the Smissmas 2026 (December 8th 2026) in-game `items
 
 ## 1. Item Type Reclassifications
 
-The following item-specific item types were changed:
+
+**Implemented as per Dec 15 Patch**
 
 | Item | Previous type | New type |
 |---|---|---|
@@ -58,7 +59,7 @@ The following item-specific item types were changed:
 | ~~Pyr'O Lantern~~ | ~~Mask~~ | ~~Lantern~~ |
 | ~~Pyro in Chinatown~~ | ~~Flair!~~ | ~~Lantern~~ |
 
-**Implemented!**
+**Not yet implemented**
 
 | Item | Previous type | New type |
 |---|---|---|
@@ -74,6 +75,8 @@ The following item-specific item types were changed:
 | The Nabler | Mask | Robotic Head |
 | Mined Mine | Hat | Headache |
 | Esprit De Corps | Jacket | Suit|
+| Honcho's Headgear | Hat | Headgear |
+
 
 
 ## 1.B. Reverts or edits of previously implemented tags.
