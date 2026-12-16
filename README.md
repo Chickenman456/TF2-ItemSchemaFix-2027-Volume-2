@@ -97,7 +97,7 @@ B-Ankh!'s "wrap" item type translated poorly outside of English, so this was cha
 - Hotrod
 - Heat Shield
 
-**Reasoning:** Since it shares the same item type as several shield weapons, "Shield" translates poorly in this context to other languages. These items either need to be changed to mask or given a new type entirely.
+**Reasoning:** Since it shares the same item type as several shield weapons, "Shield" translates poorly in this context to other languages. These items either need to be changed to Safety Apparatus or given a new type entirely.
 
 ### Mounts (or Cosmetic Vehicle)
 - Carry-Van
