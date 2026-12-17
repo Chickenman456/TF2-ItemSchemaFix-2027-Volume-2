@@ -173,7 +173,6 @@ Added the missing `#` prefix to the item-type localization key for:
 | Duck Badge | `ui/item_mtp_pickup.wav` | `ui/item_mtp_drop.wav` |
 | The Hot Hand | `ui/item_rubber_pickup.wav` | `ui/item_hat_drop.wav` |
 | Halloween Contract Package | `ui/item_pack_pickup.wav` | `ui/item_pack_drop.wav` |
-| Secret Diary | `ui/item_metal_tiny_pickup.wav` | `ui/item_metal_tiny_drop.wav` |
 | Gnome Dome | `ui/item_cardboard_pickup.wav` | `ui/item_cardboard_drop.wav` |
 | Cadaver's Cranium | `ui/item_gooey_pickup.wav` | `ui/item_gooey_pickup.wav` |
 | The Make Ogre | `ui/item_gooey_pickup.wav` | `ui/item_gooey_pickup.wav` |
