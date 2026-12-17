@@ -169,7 +169,8 @@ Added the missing `#` prefix to the item-type localization key for:
 | Heavy's Fists | `ui/item_boxing_gloves_pickup.wav` | Unchanged |
 | The Neon Annihilator | `ui/item_metal_weapon_pickup.wav` | `ui/item_metal_weapon_drop.wav` |
 | Halloween Unfilled Spellbook | `ui/item_hat_pickup.wav` | `ui/item_hat_drop.wav` |
-| Spellbook | `ui/item_paper_pickup.wav` | `ui/item_paper_pickup.wav` |
+| Jungle Inferno Pass | `ui/item_paper_pickup.wav` | `ui/item_paper_pickup.wav` |
+| Barely Melted Capacitor | `ui/item_metal_tiny_pickup.wav` | `ui/item_metal_tiny_drop.wav` |
 | Duck Badge | `ui/item_mtp_pickup.wav` | `ui/item_mtp_drop.wav` |
 | The Hot Hand | `ui/item_rubber_pickup.wav` | `ui/item_hat_drop.wav` |
 | Halloween Contract Package | `ui/item_pack_pickup.wav` | `ui/item_pack_drop.wav` |
